@@ -1,2 +1,1 @@
-[functions]
-included_files = ["content/**"]
+# Legacy Netlify config removed (content-driven functions). This site uses the Next.js App Router; deploy with `next build`.
